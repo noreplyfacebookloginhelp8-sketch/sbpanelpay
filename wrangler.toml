@@ -1,0 +1,8 @@
+name = "sb-panel-api"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+SITE_ORIGIN = "https://sbpanel.nfpanel.shop"
+NFPAY_BASE = "https://nfpay.mdazizul22580.workers.dev"
+NF_API_BASE = "https://resellerportal.nfpanel.shop/v1.php"
